@@ -2,6 +2,8 @@
 
 **Egresado de Ingeniería Industrial · agentes de IA y automatización de procesos** · Lima, Perú
 
+[LinkedIn](https://www.linkedin.com/in/franchesco-adriano-valenzuela-castillo-03a49b293/)
+
 Convierto procesos con cuellos de botella en flujos automatizados, con una persona aprobando lo importante.
 
 ## Proyectos
